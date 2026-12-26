@@ -18,4 +18,4 @@ I'm a third-year BTech student specializing in **cybersecurity** at Graphic Era 
 - Strengthening my security fundamentals through projects and labs
 
 ## Connect with me
-- LinkedIn: https://www.linkedin.com/in/diyanshi-uniyal-545154326/
+- LinkedIn: https://www.linkedin.com/in/diyanshi-uniyal/
