@@ -1,25 +1,27 @@
-# Diyanshi Uniyal
+## Hi, I'm Diyanshi Uniyal 👋
 
-Third-year BTech Computer Science & Engineering (Cybersecurity) student at Graphic Era Hill University, Dehradun (2024–2028). I completed a one-month Cybersecurity Internship at the Uttarakhand Cyber Crime Police Station under STF (Jul–Aug 2026), supporting digital monitoring, documentation, reporting, and authenticity/origin verification.
+B.Tech Cybersecurity student at **Graphic Era Hill University** (2024–2028), based in Dehradun.
 
-## Interests
+I build security-focused projects — intrusion detection and intelligent surveillance —
 
-- Security Operations (SOC) and security monitoring
-- Digital forensics
-- Network security and intrusion detection
+and completed a one-month Cybersecurity Internship at the **Uttarakhand Cyber Crime Police Station under STF** (Jul–Aug 2026), supporting digital monitoring, documentation, reporting, and authenticity/origin verification.
 
-## Tools
+Currently: hands-on with Wireshark, Linux, and networking, learning Burp Suite through labs, and looking for cybersecurity internship opportunities (SOC, Digital Forensics, Security Analyst).
 
-**I use:** Linux, Wireshark (packet analysis), Python (basics), Git/GitHub, SQL
+## Featured projects
 
-**Currently learning:** Burp Suite through labs, TryHackMe Cyber Security 101
+| Project | What it is | Stack / status |
+| --- | --- | --- |
+| Rule-Based Network Traffic Analyzer with Intrusion Detection System | Rule-based detection: monitors network traffic, flags suspicious activity, and alerts on potential threats (Aug–Dec 2025) | Repository publishing in progress |
+| Smart Security Guardian | Smart CCTV/computer-vision surveillance assisting detection of suspicious activities (Jan–Jun 2026) | Semester team project, contributor |
+| [TAPMI](https://github.com/diyanshi-1/TAPMI) | Cultural Committee Volunteer Management and Event Resource Allocation System, piloted for Kala Fest | Flask, PuLP optimisation, React |
+| [VenueHub](https://github.com/diyanshi-1/venueHub) | Venue-booking platform prototype with booking calendar and user–owner chat (Jan–Jun 2026); Firebase version at [venue-marketplace](https://github.com/diyanshi-1/venue-marketplace) | Prototype |
 
-## Selected projects
+## Skills
 
-- **Network Traffic Analyzer with Intrusion Detection System** — monitors network traffic and flags suspicious activity (Aug–Dec 2025). Repository publishing in progress.
-- **Smart Security Guardian** — semester team project (Jan–Jun 2026), contributor; CCTV/computer-vision based suspicious-activity detection.
-- **[TAPMI](https://github.com/diyanshi-1/TAPMI)** — Cultural Committee Volunteer Management and Event Resource Allocation System (Flask + PuLP optimisation + React), piloted for Kala Fest.
-- **[VenueHub](https://github.com/diyanshi-1/venueHub)** — venue-booking platform prototype (Jan–Jun 2026) with booking calendar and user–owner chat. A Firebase-based version is at [venue-marketplace](https://github.com/diyanshi-1/venue-marketplace).
+**Security:** network security, intrusion detection, network traffic analysis, digital monitoring, security controls, auditing & reporting, authenticity/origin verification
+**Languages:** Python (basics), SQL
+**Tools:** Linux, Wireshark, Git/GitHub
 
 ## Open-source contributions
 
@@ -30,12 +32,18 @@ Tested fixes prepared on my forks, pending maintainer review:
 - [capa](https://github.com/diyanshi-1/capa) — documentation reference for Android analysis
 - [Fail2ban](https://github.com/diyanshi-1/fail2ban) — manpage documentation for undocumented settings
 
-## Certifications and training
+## Certifications & training
 
-- ISC2 Security Principles (Oct 2025)
-- Google Tools of the Trade: Linux and SQL (May 2026)
-- TryHackMe cybersecurity training (in progress)
+- **ISC2 Security Principles** — Oct 2025
+- **Google Tools of the Trade: Linux and SQL** — May 2026
+- **TryHackMe cybersecurity training** — in progress
 
-## Connect
+## Currently learning
 
-- LinkedIn: https://www.linkedin.com/in/diyanshi-uniyal/
+- Burp Suite through labs
+- TryHackMe Cyber Security 101
+
+## Find me
+
+- LinkedIn: [linkedin.com/in/diyanshi-uniyal](https://www.linkedin.com/in/diyanshi-uniyal/)
+- GitHub: [@diyanshi-1](https://github.com/diyanshi-1)
