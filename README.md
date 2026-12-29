@@ -34,8 +34,8 @@ Tested fixes prepared on my forks, pending maintainer review:
 
 ## Certifications & training
 
-- **ISC2 Security Principles** — Oct 2025
-- **Google Tools of the Trade: Linux and SQL** — May 2026
+- **ISC2 Security Principles** — 26 Oct 2025 · [Verify certificate](https://coursera.org/verify/GPA2Z5TO50NJ)
+- **Google Tools of the Trade: Linux and SQL** — 22 May 2026 · [Verify certificate](https://coursera.org/verify/LWD7OGFUF4W1)
 - **TryHackMe cybersecurity training** — in progress
 
 ## Currently learning
